@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.1](https://github.com/kieksme/skills/compare/2.1.0...2.1.1) (2026-11-30)
+
+
+### Documentation
+
+* list available MCP servers in README ([#5](https://github.com/kieksme/skills/issues/5)) ([79bc237](https://github.com/kieksme/skills/commit/79bc237945f192a1d71383d0be22255cc0027dd2))
+
 ## [2.1.0](https://github.com/kieksme/skills/compare/2.0.0...2.1.0) (2026-09-23)
 
 
