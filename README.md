@@ -110,3 +110,7 @@ pnpx skills add kieksme/skills --skill mcp-builder
 The CLI usually detects Codex automatically. For a specific local agent, set the target explicitly, for example with `--agent codex` or `--agent claude-code`.
 
 The Claude MCP plugins in `.claude-plugin/marketplace.json` are not ChatGPT skills. ChatGPT requires MCPs to be configured as a separate connector or supported remote MCP integration; the commands above install skill definitions only. See the [official OpenAI skills guide](https://learn.chatgpt.com/docs/build-skills) for the ChatGPT/Codex workflow.
+
+## Homelab CI runners
+
+General CI jobs run in the `homelab-public` organization runner group. Public repositories never use `homelab-private`. Existing private deployment boundaries are preserved. A matching online runner must be available; otherwise jobs queue. Publishing jobs with provider-specific runner requirements are reviewed separately.
