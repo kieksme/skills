@@ -63,3 +63,7 @@ This document defines the guardrails for agent work in this repository.
 - For UI changes under `docs/src/`, use Atomic Design composition: `atoms -> molecules -> organisms -> templates -> pages`.
 - Do not duplicate page-local markup when an existing atom or molecule can be reused.
 - When adding or changing component props, update the related TypeScript prop definitions and the relevant docs text in the same change.
+
+## CI runner boundary
+
+Use `homelab-public` for this public repository; never target `homelab-private`.

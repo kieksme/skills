@@ -20,7 +20,7 @@ concurrency:
 jobs:
   deploy:
     name: Build and Deploy
-    runs-on: ubuntu-latest
+    runs-on: { group: homelab-public }
     # No `environment: github-pages` here: that environment’s deployment policy often
     # only allows the default branch, which blocks `release` workflows (ref = version tag).
     # Pages still deploys using `pages: write` and `id-token: write` below. To use the
